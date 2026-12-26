@@ -50,7 +50,7 @@ def load_or_build_bundle() -> dict[str, object]:
         X, t, y_spend, test_size=0.30, stratify=t, random_state=42
     )
     meta_models = fit_meta_learners(X_tr, t_tr, y_tr, random_state=42)
-    dml_models = fit_dml_models(X_tr, t_tr, y_tr, cv=3, n_trees=150, random_state=42)
+    dml_models = fit_dml_models(X_tr, t_tr, y_tr, cv=3, n_trees=40, random_state=42)
 
     scores = predict_uplift_scores(meta_models, X_te)
     dml_scores, cf_intervals = predict_dml_scores_with_ci(dml_models, X_te)
