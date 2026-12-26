@@ -1,0 +1,17 @@
+{
+  "n_total": 42613,
+  "n_test": 12784,
+  "max_abs_smd": 0.0137,
+  "top_qini_model": "T-Learner (LightGBM)",
+  "top_qini_auc": 0.1543,
+  "cf_significant_positive_count": 254,
+  "true_obs_ate": 3.1036,
+  "obs_ref_summary": {
+    "naive_biased_ate": 14.5483,
+    "dml_ate": 3.2014,
+    "refute_random_common_cause": 3.2058,
+    "refute_placebo_treatment": 0.0318,
+    "refute_data_subset": 3.2086
+  },
+  "mlflow_runs_logged": 7
+}

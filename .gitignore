@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+mlartifacts/
+*.db
+artifacts/*.joblib
+data/
+*.parquet
+*.csv
+.env
